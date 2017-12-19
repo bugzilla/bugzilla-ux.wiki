@@ -21,14 +21,14 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Implement Markdown editor (format toolbar)
 - [ ] Implement attachment overlay (drag & drop, multiple file support)
 - [ ] Implement "unread comments" separator
-- [ ] TBD
+- [ ] More improvements TBD
 
 ## Search results page
 
 - [ ] Ajaxify results loader
 - [ ] Ajaxify column customizability
 - [ ] Make table header fixed
-- [ ] Reorganize tools (alternate formats, saved search, etc.)
+- [ ] Reorganize alternate formats, saved search, etc. as a toolbar
 
 ## Misc.
 
