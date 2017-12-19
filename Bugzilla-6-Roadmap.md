@@ -2,6 +2,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 
 ## Global navigation
 
+- [x] [UX analysis](https://kyoshino.github.io/bugzilla-ux/global-navigation-analysis/)
 - [x] [Implement compact, fixed header](https://bugzilla.mozilla.org/show_bug.cgi?id=1376826)
 - [ ] [Remove footer](https://bugzilla.mozilla.org/show_bug.cgi?id=1420771)
 - [ ] [Improve sign-in experience](https://bugzilla.mozilla.org/show_bug.cgi?id=1420769)
@@ -16,6 +17,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 
 ## Bug detail page
 
+- [ ] UX analysis
 - [ ] Implement 2-column layout
 - [ ] [Implement comment reaction with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 - [ ] Implement Markdown editor (format toolbar)
@@ -26,6 +28,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 
 ## Search results page
 
+- [ ] UX analysis
 - [ ] Ajaxify results loader
 - [ ] Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
 - [ ] Make table header fixed
