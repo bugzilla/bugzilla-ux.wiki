@@ -26,7 +26,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 ## Search results page
 
 - [ ] Ajaxify results loader
-- [ ] Ajaxify column customizability
+- [ ] Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
 - [ ] Make table header fixed
 - [ ] Reorganize alternate formats, saved search, etc. as a toolbar
 
