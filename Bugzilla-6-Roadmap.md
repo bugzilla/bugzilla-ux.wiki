@@ -21,6 +21,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Implement Markdown editor (format toolbar)
 - [ ] Implement attachment overlay (drag & drop, multiple file support)
 - [ ] Implement "unread comments" separator
+- [ ] Implement handy tagging tool (that replaces keywords)
 - [ ] More improvements TBD
 
 ## Search results page
