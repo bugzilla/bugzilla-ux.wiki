@@ -28,3 +28,9 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Ajaxify results loader
 - [ ] Ajaxify column customizability
 - [ ] TBD
+
+## Misc.
+
+- [x] [Reimplement Google Analytics on bugzilla.mozilla.org](https://bugzilla.mozilla.org/show_bug.cgi?id=1379607)
+- [ ] [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
+- [ ] Implement password requirements checker
