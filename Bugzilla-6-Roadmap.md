@@ -27,7 +27,8 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 
 - [ ] Ajaxify results loader
 - [ ] Ajaxify column customizability
-- [ ] TBD
+- [ ] Make table header fixed
+- [ ] Reorganize tools (alternate formats, saved search, etc.)
 
 ## Misc.
 
