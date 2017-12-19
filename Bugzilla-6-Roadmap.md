@@ -43,4 +43,4 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Implement password generator or requirements checker
 - [ ] Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 - [ ] Triage UI bugs on Bugzilla
-- [ ] Figure out required API methods
+- [ ] Design Bugzilla API v2
