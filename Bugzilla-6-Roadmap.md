@@ -42,3 +42,5 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
 - [ ] Implement password generator or requirements checker
 - [ ] Organize scattered documents/help on Wiki, Read the Docs, in-product pages
+- [ ] Triage UI bugs on Bugzilla
+- [ ] Figure out required API methods
