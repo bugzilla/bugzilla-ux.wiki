@@ -33,12 +33,12 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
 - [ ] Make table header fixed
 - [ ] Implement filter (at least Status)
-- [ ] Implement simple list for mobile as well as Detail View (as seen in BzDeck and JIRA)
+- [ ] Implement simple list for mobile as well as Detail View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
 - [ ] Reorganize alternate formats, saved search, etc. as a toolbar
 
 ## Home page
 
-- [ ] Experiment personalized inbox as seen in BzDeck and [Buggy](https://www.peterbe.com/plog/buggy) (maybe using an old school `<iframe>`; more work in Bugzilla 7)
+- [ ] Experiment personalized inbox as seen in BzDeck (maybe using an old school `<iframe>` for the first round; more work in Bugzilla 7)
 
 ## Misc.
 
