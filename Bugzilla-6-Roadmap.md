@@ -36,6 +36,10 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Implement simple list for mobile as well as Detail View (as seen in BzDeck and JIRA)
 - [ ] Reorganize alternate formats, saved search, etc. as a toolbar
 
+## Home page
+
+- [ ] Experiment personalized inbox as seen in BzDeck and [Buggy](https://www.peterbe.com/plog/buggy) (maybe using an old school `<iframe>`; more work in Bugzilla 7)
+
 ## Misc.
 
 - [x] [Reimplement Google Analytics on bugzilla.mozilla.org](https://bugzilla.mozilla.org/show_bug.cgi?id=1379607)
