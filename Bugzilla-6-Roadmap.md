@@ -12,19 +12,22 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 ## Site-wide redesign
 
 - [ ] [Create & implement new style guide](https://bugzilla.mozilla.org/show_bug.cgi?id=1377977)
-- [ ] Implement responsive design (basic mobile support)
+- [ ] Implement responsive design (basic mobile support; more optimizations to follow)
 - [ ] Add dark theme
 
 ## Bug detail page
 
 - [ ] UX analysis
 - [ ] Implement 2-column layout
-- [ ] [Implement comment reaction with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
-- [ ] Implement Markdown editor (format toolbar)
+- [ ] [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
+    - [ ] [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
+- [ ] [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1333594)
+    - [ ] Implement Markdown editor (format toolbar) as seen in [BzDeck](https://twitter.com/BzDeck/status/728299177986408448)
 - [ ] Implement attachment overlay (drag & drop, multiple file support)
+- [ ] Show images inline
+- [ ] Use syntax highlighting for patches
 - [ ] Implement "unread comments" separator
 - [ ] Implement handy tagging tool (that replaces keywords)
-- [ ] More improvements TBD
 
 ## Search results page
 
@@ -46,6 +49,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
 - [ ] Implement password generator or requirements checker
 - [ ] Organize scattered documents/help on Wiki, Read the Docs, in-product pages
+- [ ] [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
 
 ## Non-product stuff
 
