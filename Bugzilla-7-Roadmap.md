@@ -10,3 +10,4 @@ Transforming into a fully modern web application.
 * Enhanced profile page
 * Project dashboard
 * And more ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
+* Redesign [bugzilla.org](https://www.bugzilla.org/)
