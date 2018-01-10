@@ -5,9 +5,9 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [x] [UX analysis](https://kyoshino.github.io/bugzilla-ux/global-navigation-analysis/)
 - [x] [Implement compact, fixed header](https://bugzilla.mozilla.org/show_bug.cgi?id=1376826)
 - [x] [Remove footer](https://bugzilla.mozilla.org/show_bug.cgi?id=1420771)
+- [x] [Implement Requests quick look dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1428641)
 - [ ] [Improve sign-in experience](https://bugzilla.mozilla.org/show_bug.cgi?id=1420769)
 - [ ] [Enhance search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
-- [ ] [Implement Requests quick look dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1428641)
 
 ## Site-wide redesign
 
