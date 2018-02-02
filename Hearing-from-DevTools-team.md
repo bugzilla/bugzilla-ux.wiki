@@ -9,11 +9,11 @@ Got an opportunity to have a conversation with some of the Firefox DevTools team
 * [Advanced Search](https://bugzilla.mozilla.org/query.cgi?format=advanced): always unselecting `---` in the Resolution field first to search all bugs
     * Because the status (open vs closed) sometimes/often doesn't matter
     * All the search features in Bugzilla only show open bugs by default so closed bugs might be overlooked
-* Managing bugs with bug mails: unread or read
+* Managing bugs with bug mails: unread or read in email client
     * Unproductive
 * Using My Dashboard to see requests
 * Rare to see bugs on mobile
-    * Current pages are not optimized anyway
+    * Current pages are not optimized anyway, hard to read
 
 ## Annoyances
 
@@ -21,11 +21,11 @@ Got an opportunity to have a conversation with some of the Firefox DevTools team
 * Too many fields
 * [Advanced Search](https://bugzilla.mozilla.org/query.cgi?format=advanced): hard to use
 * Typos in comments tags
-    * This will be a problem when the Keywords field is changed from pre-defined keywords to tags
+    * This will also be a problem if the Keywords field is changed from pre-defined keywords to tags
 * Modal bug view: keywords and whiteboard are similar and complementary but in different categories
-* Modal bug view: layout looks like for mobile, could be improved
+* Modal bug view: the layout looks like for mobile, could be improved
     * 2-column layout with CSS Grid may be the answer
-* Comments in monospaced font
+* Comments in monospaced font: difficult to read
     * This will be solved once Markdown support is in place
     * Keep old comments monospaced in that case
 
