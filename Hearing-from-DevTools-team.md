@@ -34,7 +34,7 @@ Got an opportunity to have a conversation with some of the Firefox DevTools team
 * [Try Server](https://wiki.mozilla.org/ReleaseEngineering/TryServer) status like [CI results](https://github.com/blog/2051-protected-branches-and-required-status-checks) on GitHub pull requests
 * GitHub migration/integration: automatically close a bug (and vice versa?)
 * Recently used products/components list on the [new bug page](https://bugzilla.mozilla.org/enter_bug.cgi)
-* New bug template with pre-filled fields
+* New bug templates with pre-filled fields
     * Cloning a bug is a workaround, but it requires to open an existing bug first
 * Editable comments
     * Typical use case: updating dead mailing list links
