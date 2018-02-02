@@ -36,6 +36,9 @@ Got an opportunity to have a conversation with some of the Firefox DevTools team
 * Recently used products/components list on the [new bug page](https://bugzilla.mozilla.org/enter_bug.cgi)
 * New bug templates with pre-filled fields
     * Cloning a bug is a workaround, but it requires to open an existing bug first
+    * Another workaround: use custom URLs like
+        * https://bugzilla.mozilla.org/new-bug#Firefox
+        * https://bugzilla.mozilla.org/enter_bug.cgi?product=Firefox&Component=Developer%20Tools&keywords=regression
 * Editable comments
     * Typical use case: updating dead mailing list links
 * Collapsible quotes in comments
