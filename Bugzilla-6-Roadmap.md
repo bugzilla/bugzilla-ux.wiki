@@ -26,7 +26,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Implement attachment overlay (drag & drop, multiple file support)
 - [ ] Show images inline
 - [ ] Use syntax highlighting for patches
-- [ ] Implement "unread comments below" separator and auto-scroll using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
+- [ ] [Implement the "new comments since" indicator and auto-scroll](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
 - [ ] Implement handy tagging tool (that replaces keywords)
 
 ## Search results page
