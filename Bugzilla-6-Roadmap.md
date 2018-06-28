@@ -1,4 +1,4 @@
-What can we do before the release of Bugzilla 6.0 in (August) 2018?
+What can we do before the release of Bugzilla 6.0 in late 2018?
 
 ## Global navigation
 
@@ -18,7 +18,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 ## Bug detail page
 
 - [ ] UX analysis
-- [ ] Implement 2-column layout
+- [ ] Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
 - [x] [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
     - [ ] Auto-scroll down to these new comments/changes
 - [ ] [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
