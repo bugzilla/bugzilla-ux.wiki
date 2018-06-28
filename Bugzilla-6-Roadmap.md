@@ -19,6 +19,8 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 
 - [ ] UX analysis
 - [ ] Implement 2-column layout
+- [x] [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
+    - [ ] Auto-scroll down to these new comments/changes
 - [ ] [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
     - [ ] [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 - [ ] [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1333594)
@@ -26,9 +28,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Implement attachment overlay (drag & drop, multiple file support)
 - [ ] Show images inline
 - [ ] Use syntax highlighting for patches
-- [ ] [Implement the "new comments since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
-    - [ ] Auto-scroll down to these new comments/changes
-- [ ] Implement handy tagging tool (that replaces keywords)
+- [x] [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
 
 ## Search results page
 
@@ -48,7 +48,8 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 
 - [x] [Reimplement Google Analytics on bugzilla.mozilla.org](https://bugzilla.mozilla.org/show_bug.cgi?id=1379607)
 - [x] [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
-- [ ] [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
+- [x] [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
+- [ ] [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
 - [ ] Implement password generator or requirements checker
 - [ ] Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 - [ ] [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
