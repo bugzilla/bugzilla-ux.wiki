@@ -40,10 +40,6 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
 - [ ] Reorganize alternate formats, saved search, etc. as a toolbar
 
-## Home page
-
-- [ ] Experiment personalized inbox as seen in BzDeck (maybe using an old school `<iframe>` for the first round; more work in Bugzilla 7)
-
 ## Misc.
 
 - [x] [Reimplement Google Analytics on bugzilla.mozilla.org](https://bugzilla.mozilla.org/show_bug.cgi?id=1379607)
@@ -51,7 +47,6 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [x] [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
 - [ ] [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
 - [ ] Implement password generator or requirements checker
-- [ ] Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 - [ ] [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
 
 ## Non-product stuff
