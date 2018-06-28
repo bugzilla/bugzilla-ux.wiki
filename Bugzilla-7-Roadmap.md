@@ -6,6 +6,7 @@ Transforming into a fully modern web application.
 * Offline support
 * Complete mobile support
 * Real time updates (avoid mid-air collisions)
+* Bug tags replacing keywords
 * Kanban board
 * Enhanced profile page
 * Project dashboard
