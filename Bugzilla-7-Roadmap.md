@@ -12,4 +12,5 @@ Transforming into a fully modern web application.
 * Project dashboard
 * Bugzilla REST API v2
 * And more ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
+* Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 * Redesign [bugzilla.org](https://www.bugzilla.org/)
