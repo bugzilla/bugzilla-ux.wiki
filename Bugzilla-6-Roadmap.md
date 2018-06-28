@@ -25,9 +25,8 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
     - [ ] [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 - [ ] [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
     - [ ] Implement Markdown editor (format toolbar) as seen in [BzDeck](https://twitter.com/BzDeck/status/728299177986408448)
-- [ ] Implement attachment overlay (drag & drop, multiple file support)
+- [ ] [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
 - [ ] Show images inline
-- [ ] Use syntax highlighting for patches
 - [x] [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
 
 ## Search results page
