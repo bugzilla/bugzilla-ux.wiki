@@ -26,18 +26,8 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 - [ ] [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
     - [ ] Implement Markdown editor (format toolbar) as seen in [BzDeck](https://twitter.com/BzDeck/status/728299177986408448)
 - [ ] [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
-- [ ] Show images inline
+- [ ] [Show images inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 - [x] [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
-
-## Search results page
-
-- [ ] UX analysis
-- [ ] Ajaxify results loader
-- [ ] Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
-- [ ] Make table header fixed
-- [ ] Implement filter (at least Status)
-- [ ] Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
-- [ ] Reorganize alternate formats, saved search, etc. as a toolbar
 
 ## Misc.
 
