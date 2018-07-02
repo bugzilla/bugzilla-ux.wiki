@@ -6,8 +6,8 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 - [x] [Implement compact, fixed header](https://bugzilla.mozilla.org/show_bug.cgi?id=1376826)
 - [x] [Remove footer](https://bugzilla.mozilla.org/show_bug.cgi?id=1420771)
 - [x] [Implement Requests quick look dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1428641)
+- [ ] [Add recently visited bugs and components to quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1472565) **[WIP]**
 - [ ] [Improve sign-in experience](https://bugzilla.mozilla.org/show_bug.cgi?id=1420769)
-- [ ] [Enhance search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
 
 ## Site-wide redesign
 
@@ -21,12 +21,12 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 - [ ] Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
 - [x] [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
     - [ ] Auto-scroll down to these new comments/changes
-- [ ] [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
+- [ ] [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535) **[WIP]**
     - [ ] [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
-- [ ] [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
+- [ ] [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878) **[WIP]**
     - [ ] Implement Markdown editor (format toolbar) as seen in [BzDeck](https://twitter.com/BzDeck/status/728299177986408448)
 - [ ] [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
-- [ ] [Show images inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
+- [ ] [Show images inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522) **[WIP]**
 - [x] [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
 
 ## Misc.
@@ -34,7 +34,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 - [x] [Reimplement Google Analytics on bugzilla.mozilla.org](https://bugzilla.mozilla.org/show_bug.cgi?id=1379607)
 - [x] [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
 - [x] [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
-- [ ] [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
+- [ ] [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313) **[WIP]**
 - [ ] Implement password generator or requirements checker
 - [ ] [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
 
