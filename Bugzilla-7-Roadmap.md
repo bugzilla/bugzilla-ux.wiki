@@ -13,6 +13,7 @@
 - [ ] Implement filter (at least Status)
 - [ ] Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
 - [ ] Reorganize alternate formats, saved search, etc. as a toolbar
+- [ ] [Mark bugs with new changes/comments on search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450)
 
 ## Home page
 
