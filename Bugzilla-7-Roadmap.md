@@ -27,6 +27,7 @@
 
 ## Better tools
 
+- [ ] [Enhanced quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
 - [ ] Kanban board
 - [ ] Enhanced profile page
 - [ ] Project dashboard
