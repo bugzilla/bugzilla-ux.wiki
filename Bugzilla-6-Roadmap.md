@@ -7,8 +7,8 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 - [x] [Remove footer](https://bugzilla.mozilla.org/show_bug.cgi?id=1420771)
 - [x] [Implement Requests quick look dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1428641)
     - [ ] [Mark unread requests in the Requests dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1471593)
-- [ ] **[WIP]** [Add recently visited bugs and components to quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1472565)
-- [ ] [Improve sign-in experience](https://bugzilla.mozilla.org/show_bug.cgi?id=1420769)
+- [ ] **[WIP]** [Allow to instantly search recently visited bugs, keywords and components in the quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1472565)
+- [ ] [Redesign mini login widget](https://bugzilla.mozilla.org/show_bug.cgi?id=1420769)
 
 ## Site-wide redesign
 
@@ -27,7 +27,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 - [ ] **[WIP]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
 - [ ] [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 - [ ] [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
-- [ ] **[WIP]** [Show images inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
+- [ ] **[WIP]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 - [x] [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
 
 ## Misc.
