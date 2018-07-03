@@ -22,10 +22,10 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 - [ ] Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
 - [x] [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
     - [ ] Auto-scroll down to these new comments/changes
-- [ ] **[WIP]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
-    - [ ] [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 - [ ] **[WIP]** [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
     - [ ] Implement Markdown editor (format toolbar) as seen in [BzDeck](https://twitter.com/BzDeck/status/728299177986408448)
+- [ ] **[WIP]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
+- [ ] [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 - [ ] [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
 - [ ] **[WIP]** [Show images inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 - [x] [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
