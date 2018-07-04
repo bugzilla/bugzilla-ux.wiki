@@ -38,6 +38,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * **[DONE]** [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
 * **[WIP]** [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
 * [Implement one-click component watching on component description pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1473261)
+* [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
 * Implement password generator or requirements checker
 * [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
 * Review page titles and social sharing metadata
