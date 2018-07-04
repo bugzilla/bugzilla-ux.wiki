@@ -40,6 +40,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * [Implement one-click component watching on component description pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1473261)
 * Implement password generator or requirements checker
 * [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
+* Review page titles and social sharing metadata
 
 ## Non-product stuff
 
