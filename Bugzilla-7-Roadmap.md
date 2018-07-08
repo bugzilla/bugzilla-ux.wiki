@@ -1,41 +1,41 @@
 ## Bug detail page
 
-- [ ] Real time updates (avoid mid-air collisions)
-- [ ] Bug tags replacing keywords
-- [ ] Use syntax highlighting for patches
+* Real time updates (avoid mid-air collisions)
+* Bug tags replacing keywords
+* Use syntax highlighting for patches
 
 ## Search results page
 
-- [ ] UX analysis
-- [ ] Ajaxify results loader
-- [ ] Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
-- [ ] Make table header fixed
-- [ ] Implement filter (at least Status)
-- [ ] Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
-- [ ] Reorganize alternate formats, saved search, etc. as a toolbar
-- [ ] [Mark bugs with new changes/comments on search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450)
+* UX analysis
+* Ajaxify results loader
+* Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
+* Make table header fixed
+* Implement filter (at least Status)
+* Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
+* Reorganize alternate formats, saved search, etc. as a toolbar
+* [Mark bugs with new changes/comments on search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450)
 
 ## Home page
 
-- [ ] Personalized inbox like BzDeck
+* Personalized inbox like BzDeck
 
 ## Modernization
 
-- [ ] Ajaxy dynamic page navigation
-- [ ] Notifications
-- [ ] Offline support
-- [ ] Complete mobile support
+* Ajaxy dynamic page navigation
+* Notifications
+* Offline support
+* Complete mobile support
 
 ## Better tools
 
-- [ ] [Enhanced quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
-- [ ] Kanban board
-- [ ] Enhanced profile page
-- [ ] Project dashboard
+* [Enhanced quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
+* Kanban board
+* Enhanced profile page
+* Project dashboard
 
 ## Even more
 
-- [ ] Bugzilla REST API v2
-- [ ] Organize scattered documents/help on Wiki, Read the Docs, in-product pages
-- [ ] More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
-- [ ] Redesign [bugzilla.org](https://www.bugzilla.org/)
+* Bugzilla REST API v2
+* Organize scattered documents/help on Wiki, Read the Docs, in-product pages
+* More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
+* Redesign [bugzilla.org](https://www.bugzilla.org/)
