@@ -20,6 +20,7 @@
 ## Home page
 
 * Personalized inbox like BzDeck
+    * The initial implementation can just be a bug list plus an `<iframe>` showing header-less bug page
 
 ## Modernization
 
