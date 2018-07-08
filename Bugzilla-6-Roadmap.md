@@ -28,6 +28,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
 * Auto-scroll down to new comments/changes
 * Implement Markdown editor (format toolbar) as seen in [BzDeck](https://twitter.com/BzDeck/status/728299177986408448)
+* [Support easy emoji input like `:+1:` or `:smile:`](https://bugzilla.mozilla.org/show_bug.cgi?id=1474153)
 * [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 * [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
 
