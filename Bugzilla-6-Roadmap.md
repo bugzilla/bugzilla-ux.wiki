@@ -2,7 +2,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 
 ## Global navigation
 
-* **[DONE]** [UX analysis](https://kyoshino.github.io/bugzilla-ux/global-navigation-analysis/)
+* **[DONE]** [UX analysis](https://www.bugzilla.org/bugzilla-ux/global-navigation-analysis/)
 * **[DONE]** [Implement compact, fixed header](https://bugzilla.mozilla.org/show_bug.cgi?id=1376826)
 * **[DONE]** [Remove footer](https://bugzilla.mozilla.org/show_bug.cgi?id=1420771)
 * **[DONE]** [Implement Requests quick look dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1428641)
