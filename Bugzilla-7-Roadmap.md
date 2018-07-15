@@ -7,6 +7,10 @@
 * Use syntax highlighting for patches
 * [Show a mini user profile when hovering over a user](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
 
+## Advanced search page
+
+* UX analysis
+
 ## Search results page
 
 * UX analysis
