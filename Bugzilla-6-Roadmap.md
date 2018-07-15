@@ -13,7 +13,6 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 ## Site-wide redesign
 
 * [Create & implement new style guide](https://bugzilla.mozilla.org/show_bug.cgi?id=1377977)
-* Implement responsive design (basic mobile support; more optimizations to follow)
 * Add dark theme
 
 ## Bug detail page
@@ -27,7 +26,6 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * Auto-scroll down to new comments/changes
 * [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 * [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
-* [Show a mini user profile when hovering over a user](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
 
 ## Comment Editing
 
