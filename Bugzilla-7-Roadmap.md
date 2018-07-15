@@ -5,6 +5,7 @@
     * [Web Push](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) is not supported in [Mojolicious](https://bugzilla.mozilla.org/show_bug.cgi?id=1455495) yet, but [server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) can be used instead
 * Bug tags replacing keywords
 * Use syntax highlighting for patches
+* [Show a mini user profile when hovering over a user](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
 
 ## Search results page
 
@@ -27,7 +28,7 @@
 * Ajaxy dynamic page navigation
 * Notifications
 * Offline support
-* Complete mobile support
+* Responsive design (mobile support)
 
 ## Better tools
 
