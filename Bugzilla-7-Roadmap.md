@@ -31,6 +31,10 @@
 * Personalized inbox like BzDeck
     * The initial implementation can just be a bug list plus an `<iframe>` showing header-less bug page
 
+## Preferences page
+
+* UX analysis
+
 ## Modernization
 
 * Ajaxy dynamic page navigation
