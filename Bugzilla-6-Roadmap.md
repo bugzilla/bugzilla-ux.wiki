@@ -19,8 +19,8 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 
 * **[DONE]** [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
 * **[DONE]** [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
-* **[WIP]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 * **[WIP]** [Implement one-click component watching on bug modal and component description pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1472954)
+* **[WIP]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 * UX analysis
 * Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
 * Auto-scroll down to new comments/changes
@@ -41,6 +41,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * **[DONE]** [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
 * **[DONE]** [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
 * **[WIP]** [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
+* **[WIP]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
 * [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
 * [Support user name other than email address](https://bugzilla.mozilla.org/show_bug.cgi?id=1372631)
 * Implement password generator or requirements checker
