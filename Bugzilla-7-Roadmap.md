@@ -3,6 +3,7 @@
 * Real time updates (avoid mid-air collisions)
     * [Bugzfeed](https://mrcote.info/blog/2014/04/04/bugzfeed-bugzilla-push-notifications/) was based on WebSockets which doesn’t work with HTTP/2
     * [Web Push](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) is not supported in [Mojolicious](https://bugzilla.mozilla.org/show_bug.cgi?id=1455495) yet, but [server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) can be used instead
+* Ajaxify comment posting 
 * Bug tags replacing keywords
 * Use syntax highlighting for patches
 * [Show a mini user profile when hovering over a user](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
@@ -10,6 +11,7 @@
 ## New bug page
 
 * UX analysis
+* Merge enhancements from the [new-bug page](https://bugzilla.mozilla.org/new-bug)
 
 ## Advanced search page
 
@@ -29,7 +31,7 @@
 ## Home page
 
 * Personalized inbox like BzDeck
-    * The initial implementation can just be a bug list plus an `<iframe>` showing header-less bug page
+    * The initial implementation can just be a bug list taken from My Dashboard plus an `<iframe>` showing header-less bug page
 
 ## Preferences page
 
@@ -45,13 +47,18 @@
 ## Better tools
 
 * [Enhanced quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
-* Kanban board: make it easier to manage bugs in particular products
-* Redesigned profile page: contribution graph like GitHub
-* Product dashboard: open/closed bug charts, top contributors, recent bugs
+* Kanban board
+    * Make it easier to manage bugs in particular products
+* Redesigned profile page
+    * Add contribution graph like GitHub
+* Product dashboard
+    * Replace the current component description pages
+    * Show open/closed bug charts, top contributors, recent bugs
 
 ## Even more
 
 * Bugzilla REST API v2
+    * Remove JSON-PRC, XML-RPC and BzAPI shim with Bugzilla 8
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
 * Reboot [bugzilla.org](https://www.bugzilla.org/)
