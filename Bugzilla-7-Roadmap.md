@@ -45,13 +45,13 @@
 ## Better tools
 
 * [Enhanced quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
-* Kanban board
-* Enhanced profile page
-* Project dashboard
+* Kanban board: make it easier to manage bugs in particular products
+* Redesigned profile page: contribution graph like GitHub
+* Product dashboard: open/closed bug charts, top contributors, recent bugs
 
 ## Even more
 
 * Bugzilla REST API v2
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
-* Redesign [bugzilla.org](https://www.bugzilla.org/)
+* Reboot [bugzilla.org](https://www.bugzilla.org/)
