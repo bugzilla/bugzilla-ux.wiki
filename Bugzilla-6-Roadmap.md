@@ -26,6 +26,12 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * Auto-scroll down to new comments/changes
 * [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 
+## Bug filing & editing
+
+* **[DONE]** [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
+* **[WIP]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
+* [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
+
 ## Comment editing
 
 * **[DONE]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
@@ -39,12 +45,6 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * **[DONE]** [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
 * **[ALMOST DONE]** [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
 * [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
-
-## Bug filing & editing
-
-* **[DONE]** [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
-* **[WIP]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
-* [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
 
 ## Even more
 
