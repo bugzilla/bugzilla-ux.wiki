@@ -60,5 +60,7 @@
 * Bugzilla REST API v2
     * Remove JSON-PRC, XML-RPC and BzAPI shim with Bugzilla 8
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
+* GitHub integration
+* Slack integration
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
 * Reboot [bugzilla.org](https://www.bugzilla.org/)
