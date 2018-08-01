@@ -1,3 +1,5 @@
+Triage needed.
+
 ## Bug detail page
 
 * Real time updates (avoid mid-air collisions)
