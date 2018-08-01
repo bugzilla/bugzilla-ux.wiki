@@ -11,7 +11,7 @@
     * Explain unintended side effects like [GitHub](https://help.github.com/articles/what-happens-when-i-change-my-username/)
     * Implement nickname availability checker in frontend (JS)
     * Support the new field input in backend (Perl)
-* Update all the features to accept nicknames in addition to (or instead of) email addresses
+* Force new users to input nicknames on sign up
 * Announce the general availability of nicknames on the UI and via mailing lists
     * Provide a link to the new Profile page
     * Allow to change their nickname on a first-come-first-served basis
@@ -20,4 +20,4 @@
     * Alternatively, avatar + nickname + real name, or just nickname
     * No more email addresses
     * Explain these guidelines in the new Bugzilla Design System
-* Force new users to input nicknames on sign up
+* Update all the features to accept nicknames in addition to (or instead of) email addresses
