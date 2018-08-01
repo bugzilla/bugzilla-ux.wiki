@@ -49,7 +49,7 @@
 * [Enhanced quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
 * Kanban board
     * Make it easier to manage bugs in particular products
-* Redesigned profile page
+* Redesign profile page
     * Add contribution graph like GitHub
 * Product dashboard
     * Replace the current component description pages
@@ -58,7 +58,6 @@
 ## Even more
 
 * Bugzilla REST API v2
-    * Remove JSON-PRC, XML-RPC and BzAPI shim with Bugzilla 8
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 * GitHub integration
 * Slack integration
