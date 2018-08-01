@@ -53,7 +53,7 @@ Coming (hopefully) 2019. Triage needed.
     * Make it easier to manage bugs in particular products
 * Redesign profile page
     * Add contribution graph like GitHub
-* Product dashboard
+* Product/component dashboards
     * Replace the current component description pages
     * Show open/closed bug charts, top contributors, recent bugs
 
