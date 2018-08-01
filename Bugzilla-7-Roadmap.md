@@ -61,7 +61,9 @@ Triage needed.
 
 * Bugzilla REST API v2
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
-* GitHub integration: [webhook](https://developer.github.com/webhooks/) support
+* GitHub integration
+    * [webhook](https://developer.github.com/webhooks/) support
+    * migration tool: requires multiple authors, reviewers field etc. so Bugzilla will be compatible with GitHub
 * Slack integration
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
 * Reboot [bugzilla.org](https://www.bugzilla.org/)
