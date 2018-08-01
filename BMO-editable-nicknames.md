@@ -11,7 +11,8 @@
     * Explain unintended side effects like [GitHub](https://help.github.com/articles/what-happens-when-i-change-my-username/)
     * Implement nickname availability checker in frontend (JS)
     * Support the new field input in backend (Perl)
-* Force new users to input nicknames on sign up
+* Force new users to choose nicknames on sign up
+    * If signing in with GitHub, their GitHub ID could be used
 * Announce the general availability of nicknames on the UI and via mailing lists
     * Provide a link to the new Profile page
     * Allow to change their nickname on a first-come-first-served basis
