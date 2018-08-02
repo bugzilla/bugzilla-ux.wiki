@@ -59,6 +59,7 @@ Coming (hopefully) 2019. Triage needed.
 
 ## Even more
 
+* Research and optimize the onboarding experience, for both Mozilla employees and contributors
 * Bugzilla REST API v2
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 * GitHub integration
