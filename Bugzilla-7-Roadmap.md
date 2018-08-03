@@ -8,6 +8,7 @@ Coming (hopefully) 2019. Triage needed.
 * Ajaxify comment posting 
 * Bug tags replacing keywords
 * Use syntax highlighting for patches
+* [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
 * [Show a mini user profile when hovering over a user](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
 
 ## New bug page
@@ -60,11 +61,13 @@ Coming (hopefully) 2019. Triage needed.
 ## Even more
 
 * Research and optimize the onboarding experience, for both Mozilla employees and contributors
+    * Implement password generator or requirements checker
 * Bugzilla REST API v2
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 * GitHub integration
     * [webhook](https://developer.github.com/webhooks/) support
     * migration tool: requires [multiple assignees](https://blog.github.com/2016-05-27-multiple-assignees-on-issues-and-pull-requests/), reviewers field etc. so Bugzilla will be compatible with GitHub
 * Slack integration
+* Review page titles and social sharing metadata
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
 * Reboot [bugzilla.org](https://www.bugzilla.org/)
