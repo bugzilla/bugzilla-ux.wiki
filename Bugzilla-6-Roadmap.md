@@ -44,15 +44,12 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 
 * **[SHIPPED]** [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
 * **[WIP]** [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
-* [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
 
 ## Even more
 
 * **[SHIPPED]** [Reimplement Google Analytics on bugzilla.mozilla.org](https://bugzilla.mozilla.org/show_bug.cgi?id=1379607)
 * [Support user name other than email address](https://bugzilla.mozilla.org/show_bug.cgi?id=1372631)
-* Implement password generator or requirements checker
 * [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
-* Review page titles and social sharing metadata
 
 ## Non-product stuff
 
