@@ -19,7 +19,6 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 
 * **[SHIPPED]** [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
 * **[SHIPPED]** [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
-* **[SHIPPED]** [Implement one-click component watching on bug modal and component description pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1472954)
 * **[WIP]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 * UX analysis
 * Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
@@ -48,6 +47,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 ## Even more
 
 * **[SHIPPED]** [Reimplement Google Analytics on bugzilla.mozilla.org](https://bugzilla.mozilla.org/show_bug.cgi?id=1379607)
+* **[SHIPPED]** [Implement one-click component watching](https://bugzilla.mozilla.org/show_bug.cgi?id=1472954)
 * [Support user name other than email address](https://bugzilla.mozilla.org/show_bug.cgi?id=1372631)
 * [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
 
