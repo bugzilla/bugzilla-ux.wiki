@@ -41,13 +41,6 @@ Coming (hopefully) 2019. Triage needed.
 
 * UX analysis
 
-## Modernization
-
-* Ajaxy dynamic page navigation
-* Notifications
-* Offline support
-* Responsive design (mobile support)
-
 ## Better tools
 
 * [Enhanced quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1376836)
