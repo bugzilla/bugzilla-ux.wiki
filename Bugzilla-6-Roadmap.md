@@ -56,4 +56,4 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 * Develop UX brief, high-level plan
 * Create blog
 * Triage UI bugs on Bugzilla
-* BMO user survey
+* [BMO user survey](https://github.com/bugzilla/bugzilla-ux/wiki/BMO-user-survey)
