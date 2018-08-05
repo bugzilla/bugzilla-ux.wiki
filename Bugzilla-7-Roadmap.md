@@ -23,7 +23,7 @@ Coming (hopefully) 2019. Triage needed.
 ## Search results page
 
 * UX analysis
-* Ajaxify results loader
+* Ajaxify results loader, drop legacy server push (`multipart/x-mixed-replace`) technology
 * Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
 * Make table header fixed
 * Implement filter (at least Status)
