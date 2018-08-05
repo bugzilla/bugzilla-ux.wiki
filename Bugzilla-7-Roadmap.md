@@ -64,6 +64,7 @@ Coming (hopefully) 2019. Triage needed.
 ## Even more
 
 * Research and optimize the onboarding experience, for both Mozilla employees and contributors
+    * Talk to Mozilla’s internal teams handling these areas
     * Implement password generator or requirements checker
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
 * Review page titles and social sharing metadata
