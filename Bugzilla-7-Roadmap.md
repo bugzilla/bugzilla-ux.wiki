@@ -59,16 +59,20 @@ Coming (hopefully) 2019. Triage needed.
     * Replace the current component description pages
     * Show open/closed bug charts, top contributors, recent bugs
 
+## Integrations
+
+* Bugzilla REST API v2
+* GitHub [webhook](https://developer.github.com/webhooks/) support
+    * Automatically attach pull request links and close bugs without a 3rd party bot
+* GitHub migration support
+    * Requires [multiple assignees](https://blog.github.com/2016-05-27-multiple-assignees-on-issues-and-pull-requests/), reviewers field etc. so Bugzilla will be compatible with GitHub
+* Slack integration
+
 ## Even more
 
 * Research and optimize the onboarding experience, for both Mozilla employees and contributors
     * Implement password generator or requirements checker
-* Bugzilla REST API v2
 * Organize scattered documents/help on Wiki, Read the Docs, in-product pages
-* GitHub integration
-    * [webhook](https://developer.github.com/webhooks/) support
-    * migration tool: requires [multiple assignees](https://blog.github.com/2016-05-27-multiple-assignees-on-issues-and-pull-requests/), reviewers field etc. so Bugzilla will be compatible with GitHub
-* Slack integration
 * Review page titles and social sharing metadata
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
 * Reboot [bugzilla.org](https://www.bugzilla.org/)
