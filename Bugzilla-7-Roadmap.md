@@ -68,7 +68,7 @@ Coming (hopefully) 2019. Triage needed.
 * Research and optimize the onboarding experience, for both Mozilla employees and contributors
     * Talk to Mozilla’s internal teams handling these areas (stakeholder interviews)
     * Implement password generator or requirements checker
-* Organize scattered documents/help on Wiki, Read the Docs, in-product pages
+* Organize scattered documents/help on Wiki ([BMO](https://wiki.mozilla.org/BMO) & [upstream](https://wiki.mozilla.org/Bugzilla)), Read the Docs ([BMO](https://bmo.readthedocs.io/en/latest/) & [upstream](https://bugzilla.readthedocs.io/en/latest/)), in-product pages
 * Review page titles and social sharing metadata
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
 * Reboot [bugzilla.org](https://www.bugzilla.org/)
