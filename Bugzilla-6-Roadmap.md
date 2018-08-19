@@ -34,7 +34,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 ## Comment editing
 
 * **[SHIPPED]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
-* **[DONE]** [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
+* **[WIP]** [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
 * [Implement text formatting toolbar for comment field](https://bugzilla.mozilla.org/show_bug.cgi?id=1476107)
 * [Support easy emoji input like `:+1:` or `:smile:`](https://bugzilla.mozilla.org/show_bug.cgi?id=1474153)
 * [Support using user mentions in comments to tag people for needinfo](https://bugzilla.mozilla.org/show_bug.cgi?id=1352571)
