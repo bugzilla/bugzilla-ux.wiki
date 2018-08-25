@@ -1,0 +1,1 @@
+Support Bugzilla UX by [tipping Kohei](https://www.paypal.me/kohei)
