@@ -43,7 +43,7 @@ What can we do before the release of Bugzilla 6.0 in late 2018?
 ## File attaching
 
 * **[SHIPPED]** [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
-* **[DONE]** [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
+* **[SHIPPED]** [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
 
 ## Even more
 
