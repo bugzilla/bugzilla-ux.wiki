@@ -1,5 +1,7 @@
 What can we do before the release of Bugzilla 6.0 in late 2018?
 
+Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of Bugzilla 6
+
 ## Site-wide redesign
 
 * [Create & implement new style guide](https://bugzilla.mozilla.org/show_bug.cgi?id=1377977)
