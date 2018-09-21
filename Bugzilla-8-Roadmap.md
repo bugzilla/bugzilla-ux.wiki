@@ -5,7 +5,7 @@
 
 ## Modernization
 
-* Ajaxy dynamic page navigation
+* Ajaxy dynamic page navigation = single page app
 * Notifications
 * Offline support
 * Complete mobile support
