@@ -30,16 +30,16 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 ## Bug filing & editing
 
 * **[SHIPPED]** [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
-* **[WIP]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
-* **[WIP]** [Insert form widgets for approval flag requests instead of free-form comment text](https://bugzilla.mozilla.org/show_bug.cgi?id=1489718)
-* **[WIP]** [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
+* **[MERGED]** [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
+* **[IN REVIEW]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
+* **[IN REVIEW]** [Insert form widgets for approval flag requests instead of free-form comment text](https://bugzilla.mozilla.org/show_bug.cgi?id=1489718)
 * [Improve flag UI by using buttons instead of dropdown list](https://bugzilla.mozilla.org/show_bug.cgi?id=1489808)
 
 ## Comment editing
 
 * **[SHIPPED]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
+* **[IN REVIEW]** [Allow users in editbugs group to edit comments](https://bugzilla.mozilla.org/show_bug.cgi?id=1484477)
 * **[WIP]** [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
-* **[WIP]** [Allow users in editbugs group to edit comments](https://bugzilla.mozilla.org/show_bug.cgi?id=1484477)
 * [Implement text formatting toolbar for comment field](https://bugzilla.mozilla.org/show_bug.cgi?id=1476107)
 * [Support easy emoji input like `:+1:` or `:smile:`](https://bugzilla.mozilla.org/show_bug.cgi?id=1474153)
 * [Support using user mentions in comments to tag people for needinfo](https://bugzilla.mozilla.org/show_bug.cgi?id=1352571)
