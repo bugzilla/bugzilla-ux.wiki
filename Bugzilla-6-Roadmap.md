@@ -31,8 +31,8 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 
 * **[SHIPPED]** [Modify product selector layout on Browse and Enter Bug pages](https://bugzilla.mozilla.org/show_bug.cgi?id=1419973)
 * **[MERGED]** [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
+* **[MERGED]** [Insert form widgets for approval flag requests instead of free-form comment text](https://bugzilla.mozilla.org/show_bug.cgi?id=1489718)
 * **[IN REVIEW]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
-* **[IN REVIEW]** [Insert form widgets for approval flag requests instead of free-form comment text](https://bugzilla.mozilla.org/show_bug.cgi?id=1489718)
 * [Improve flag UI by using buttons instead of dropdown list](https://bugzilla.mozilla.org/show_bug.cgi?id=1489808)
 
 ## Comment editing
