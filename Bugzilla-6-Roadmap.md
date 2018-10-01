@@ -13,7 +13,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[SHIPPED]** [Implement compact, fixed header](https://bugzilla.mozilla.org/show_bug.cgi?id=1376826)
 * **[SHIPPED]** [Remove footer](https://bugzilla.mozilla.org/show_bug.cgi?id=1420771)
 * **[SHIPPED]** [Implement Requests quick look dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1428641)
-* **[WIP]** [Allow to instantly search recently visited bugs, keywords and components in the quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1472565)
+* **[IN REVIEW]** [Allow to instantly search recently visited bugs, keywords and components in the quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1472565)
 * [Notify unread requests and mark them in the Requests dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1471593)
 * [Redesign mini login widget](https://bugzilla.mozilla.org/show_bug.cgi?id=1420769)
 
