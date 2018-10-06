@@ -10,11 +10,17 @@ Coming (hopefully) 2019. Triage needed.
 * Use syntax highlighting for patches
 * [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
 * [Show a mini user profile when hovering over a user](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
+* [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 
 ## New bug page
 
 * UX analysis
 * Merge enhancements from the [new-bug page](https://bugzilla.mozilla.org/new-bug)
+
+## Comment editing
+
+* [Support easy emoji input like `:+1:` or `:smile:`](https://bugzilla.mozilla.org/show_bug.cgi?id=1474153)
+* [Support using user mentions in comments to tag people for needinfo](https://bugzilla.mozilla.org/show_bug.cgi?id=1352571)
 
 ## Advanced search page
 
