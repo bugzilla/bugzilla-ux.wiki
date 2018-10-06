@@ -25,7 +25,6 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * UX analysis
 * Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
 * Auto-scroll down to new comments/changes
-* [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 
 ## Bug filing & editing
 
@@ -41,8 +40,6 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[IN REVIEW]** [Allow users in editbugs group to edit comments](https://bugzilla.mozilla.org/show_bug.cgi?id=1484477)
 * **[WIP]** [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
 * [Implement text formatting toolbar for comment field](https://bugzilla.mozilla.org/show_bug.cgi?id=1476107)
-* [Support easy emoji input like `:+1:` or `:smile:`](https://bugzilla.mozilla.org/show_bug.cgi?id=1474153)
-* [Support using user mentions in comments to tag people for needinfo](https://bugzilla.mozilla.org/show_bug.cgi?id=1352571)
 
 ## File attaching
 
