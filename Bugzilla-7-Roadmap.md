@@ -1,5 +1,10 @@
 Coming (hopefully) 2019. Triage needed.
 
+## Site-wide enhancements
+
+* [Show user hovercards](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
+* [Show bug hovercards](https://bugzilla.mozilla.org/show_bug.cgi?id=1497877)
+
 ## Bug detail page
 
 * Real time updates (avoid mid-air collisions)
@@ -9,7 +14,6 @@ Coming (hopefully) 2019. Triage needed.
 * Bug tags replacing keywords
 * Use syntax highlighting for patches
 * [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
-* [Show a mini user profile when hovering over a user](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
 * [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
 
 ## New bug page
