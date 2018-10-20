@@ -43,6 +43,7 @@ Coming (hopefully) 2019. Triage needed.
     * Implement filter (at least Status)
     * Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
     * [Mark bugs with new changes/comments on search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450)
+    * Show both all bugs by default, providing a filter to only show open or closed bugs
 
 ## Home page
 
