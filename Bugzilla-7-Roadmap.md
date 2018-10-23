@@ -12,6 +12,7 @@ Coming (hopefully) 2019. Triage needed.
     * [Web Push](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) is not supported in [Mojolicious](https://bugzilla.mozilla.org/show_bug.cgi?id=1455495) yet, but [server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) can be used instead
 * Ajaxify comment posting 
 * Bug tags replacing keywords
+* [Show bug references inline (auto linking whenever a comment is posted) like GitHub issues](https://bugzilla.mozilla.org/show_bug.cgi?id=1501333)
 * Use syntax highlighting for patches
 * [Implement attachment overlay](https://bugzilla.mozilla.org/show_bug.cgi?id=278469) (drag & drop, multiple file support)
 * [Implement comment reactions with emoji](https://bugzilla.mozilla.org/show_bug.cgi?id=1421401)
