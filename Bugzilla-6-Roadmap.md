@@ -22,9 +22,6 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[SHIPPED]** [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
 * **[SHIPPED]** [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
 * **[WIP]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
-* UX analysis
-* Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
-* Auto-scroll down to new comments/changes
 
 ## Bug filing & editing
 
@@ -53,10 +50,3 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[SHIPPED]** [Implement one-click component watching](https://bugzilla.mozilla.org/show_bug.cgi?id=1472954)
 * [Support user name other than email address](https://bugzilla.mozilla.org/show_bug.cgi?id=1372631)
 * [Provide new favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=1241904)
-
-## Non-product stuff
-
-* Develop UX brief, high-level plan
-* Create blog
-* Triage UI bugs on Bugzilla
-* [BMO user survey](https://github.com/bugzilla/bugzilla-ux/wiki/BMO-user-survey)
