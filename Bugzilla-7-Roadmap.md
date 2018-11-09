@@ -7,6 +7,9 @@ Coming (hopefully) 2019. Triage needed.
 
 ## Bug detail page
 
+* UX analysis
+* Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
+* Auto-scroll down to new comments/changes
 * Real time updates (avoid mid-air collisions)
     * [Bugzfeed](https://mrcote.info/blog/2014/04/04/bugzfeed-bugzilla-push-notifications/) was based on WebSockets which doesn’t work with HTTP/2
     * [Web Push](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) is not supported in [Mojolicious](https://bugzilla.mozilla.org/show_bug.cgi?id=1455495) yet, but [server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) can be used instead
@@ -83,4 +86,11 @@ Coming (hopefully) 2019. Triage needed.
 * Review page titles and social sharing metadata
 * Review [status, resolution (bug life cycle)](https://twitter.com/BugzillaUX/status/1045876852919742464) and other fields
 * More ideas from [BzDeck](https://github.com/bzdeck/bzdeck/issues?q=label%3Afeature)
+
+## Non-product stuff
+
+* Develop UX brief, high-level plan
+* Create blog
+* Triage UI bugs on Bugzilla
+* [BMO user survey](https://github.com/bugzilla/bugzilla-ux/wiki/BMO-user-survey)
 * Reboot [bugzilla.org](https://www.bugzilla.org/)
