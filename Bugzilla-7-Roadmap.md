@@ -2,6 +2,7 @@ Coming (hopefully) 2019. Triage needed.
 
 ## Site-wide enhancements
 
+* Basic mobile support
 * [Show user hovercards](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
 * [Show bug hovercards](https://bugzilla.mozilla.org/show_bug.cgi?id=1497877)
 
