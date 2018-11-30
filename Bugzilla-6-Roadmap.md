@@ -35,7 +35,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 ## Comment editing
 
 * **[SHIPPED]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
-* **[IN REVIEW]** [Allow users in editbugs group to edit comments](https://bugzilla.mozilla.org/show_bug.cgi?id=1484477)
+* **[DOGFOODING]** [Allow users in editbugs group to edit comments](https://bugzilla.mozilla.org/show_bug.cgi?id=1484477)
 * **[WIP]** [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
 * [Implement text formatting toolbar for comment field](https://bugzilla.mozilla.org/show_bug.cgi?id=1476107)
 
