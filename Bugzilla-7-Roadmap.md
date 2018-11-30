@@ -83,6 +83,7 @@ Coming (hopefully) 2019. Triage needed.
 * Research and optimize the onboarding experience, for both Mozilla employees and contributors
     * Talk to Mozilla’s internal teams handling these areas (stakeholder interviews)
     * Implement password generator or requirements checker
+    * Add support for Google and Firefox accounts?
     * Create an entire customer journey map
 * Organize scattered documents/help on Wiki ([BMO](https://wiki.mozilla.org/BMO) & [upstream](https://wiki.mozilla.org/Bugzilla)), Read the Docs ([BMO](https://bmo.readthedocs.io/en/latest/) & [upstream](https://bugzilla.readthedocs.io/en/latest/)), in-product pages
 * Review page titles and social sharing metadata
