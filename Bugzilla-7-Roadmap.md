@@ -72,7 +72,7 @@ Coming (hopefully) 2019. Triage needed.
 
 ## Integrations
 
-* Bugzilla REST API v2
+* Bugzilla GraphQL API v1
 * [GitHub integration](https://bugzilla.mozilla.org/show_bug.cgi?id=1496895)
     * [Webhook](https://developer.github.com/webhooks/) support: Automatically attach pull request links and close bugs without a 3rd party bot
     * Migration support: Requires [multiple assignees](https://bugzilla.mozilla.org/show_bug.cgi?id=1501114), reviewers field etc. so Bugzilla will be compatible with GitHub
