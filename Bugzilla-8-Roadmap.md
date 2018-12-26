@@ -12,6 +12,6 @@
 
 ## Even more
 
-* Resign email notifications
+* Redesign email notifications
 * Remove JSON-PRC, XML-RPC and BzAPI shim in favour of GraphQL API v1
 * Develop a new extension system that works with a single-page JavaScript app architecture
