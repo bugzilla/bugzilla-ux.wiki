@@ -21,7 +21,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 
 * **[SHIPPED]** [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
 * **[SHIPPED]** [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
-* **[WIP]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
+* **[WIP]** [Show image/text attachments and Firefox Screenshots inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 
 ## Bug filing & editing
 
