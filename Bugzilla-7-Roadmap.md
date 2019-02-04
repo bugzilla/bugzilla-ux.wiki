@@ -44,7 +44,10 @@ Coming (hopefully) 2019. Triage needed.
     * Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
     * Re-implement the cookie-based navigation with a client-side local storage, stop using `list_id` server side
 * Enhancements
-    * Show all bugs by default, provide a quick filter to only show open or closed bugs
+    * Provide a quick filter
+        * Open, Closed, All
+        * Time range (returning recent bugs by default, maybe 1 or 2 years?)
+        * [Bug type](https://bugzilla.mozilla.org/show_bug.cgi?id=1522341): defect, enhancement or task
     * Reorganize alternate formats, saved search, etc. as a toolbar
     * Make table header fixed
     * Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
