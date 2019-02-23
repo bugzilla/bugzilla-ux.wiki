@@ -4,8 +4,7 @@ Coming (hopefully) 2019. Triage needed.
 
 * Refine UI design with new custom icons
 * Basic mobile support
-* [Show user hovercards](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
-* [Show bug hovercards](https://bugzilla.mozilla.org/show_bug.cgi?id=1497877)
+* [Create hovercards for user, bug, product, component](https://bugzilla.mozilla.org/show_bug.cgi?id=1146763)
 
 ## Bug detail page
 
@@ -38,11 +37,11 @@ Coming (hopefully) 2019. Triage needed.
 
 ## Search results page
 
-* [UX analysis](https://docs.google.com/document/d/19roGZ3ehD-EoYwhAl0ffNLPzuzXUGWoUGifWFNRK2AA/edit)
+* **[WIP]** [UX analysis](https://bugzilla.mozilla.org/show_bug.cgi?id=1525037)
 * Modernization
     * Ajaxify results loader
     * Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
-    * [Re-implement bug list navigation with local storage](https://bugzilla.mozilla.org/show_bug.cgi?id=1496879)
+    * **[WIP]** [Re-implement bug list navigation with local storage](https://bugzilla.mozilla.org/show_bug.cgi?id=1496879)
 * Enhancements
     * Provide a quick filter
         * Open, Closed, All
