@@ -38,11 +38,11 @@ Coming (hopefully) 2019. Triage needed.
 
 ## Search results page
 
-* UX analysis
+* [UX analysis](https://docs.google.com/document/d/19roGZ3ehD-EoYwhAl0ffNLPzuzXUGWoUGifWFNRK2AA/edit)
 * Modernization
     * Ajaxify results loader
     * Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
-    * Re-implement the cookie-based navigation with a client-side local storage, stop using `list_id` server side
+    * [Re-implement bug list navigation with local storage](https://bugzilla.mozilla.org/show_bug.cgi?id=1496879)
 * Enhancements
     * Provide a quick filter
         * Open, Closed, All
