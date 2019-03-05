@@ -13,7 +13,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[SHIPPED]** [Implement compact, fixed header](https://bugzilla.mozilla.org/show_bug.cgi?id=1376826)
 * **[SHIPPED]** [Remove footer](https://bugzilla.mozilla.org/show_bug.cgi?id=1420771)
 * **[SHIPPED]** [Implement Requests quick look dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1428641)
-* **[IN REVIEW]** [Allow to instantly search recently visited bugs, keywords and components in the quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1472565)
+* **[UNDER REVIEW]** [Allow to instantly search recently visited bugs, keywords and components in the quick search bar](https://bugzilla.mozilla.org/show_bug.cgi?id=1472565)
 * [Notify unread requests and mark them in the Requests dropdown](https://bugzilla.mozilla.org/show_bug.cgi?id=1471593)
 * [Redesign mini login widget](https://bugzilla.mozilla.org/show_bug.cgi?id=1420769)
 
@@ -21,7 +21,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 
 * **[SHIPPED]** [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
 * **[SHIPPED]** [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
-* **[WIP]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
+* **[UNDER REVIEW]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 
 ## Bug filing & editing
 
@@ -29,7 +29,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[SHIPPED]** [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
 * **[SHIPPED]** [Insert form widgets for approval flag requests instead of free-form comment text](https://bugzilla.mozilla.org/show_bug.cgi?id=1489718)
 * **[SHIPPED]** [Add Ctrl/Cmd+Enter keyboard shortcut to submit form](https://bugzilla.mozilla.org/show_bug.cgi?id=1009716)
-* **[IN REVIEW]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
+* **[UNDER REVIEW]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
 * **[WIP]** [Improve flag UI by using buttons instead of dropdown list](https://bugzilla.mozilla.org/show_bug.cgi?id=1489808)
 
 ## Comment editing
@@ -37,7 +37,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[SHIPPED]** [Enable emoji support](https://bugzilla.mozilla.org/show_bug.cgi?id=1253535)
 * **[SHIPPED]** [Allow users in editbugs group to edit comments](https://bugzilla.mozilla.org/show_bug.cgi?id=1484477)
 * **[SHIPPED]** [Enable Markdown support](https://bugzilla.mozilla.org/show_bug.cgi?id=1456878)
-* [Implement new Markdown editor widget with text formatting toolbar and keyboard shortcuts](https://bugzilla.mozilla.org/show_bug.cgi?id=1476107)
+* **[WIP]** [Implement new Markdown editor widget with text formatting toolbar and keyboard shortcuts](https://bugzilla.mozilla.org/show_bug.cgi?id=1476107)
 
 ## File attaching
 
