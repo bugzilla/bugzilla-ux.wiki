@@ -9,8 +9,6 @@ Coming (hopefully) 2019. Triage needed.
 ## Bug detail page
 
 * UX analysis
-* Implement 2-column layout like [Xfce's Bugzilla](https://bugzilla.xfce.org/show_bug.cgi?id=12345)
-* Auto-scroll down to new comments/changes
 * Real time updates (avoid mid-air collisions)
     * [Bugzfeed](https://mrcote.info/blog/2014/04/04/bugzfeed-bugzilla-push-notifications/) was based on WebSockets which doesn’t work with HTTP/2
     * [Web Push](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) is not supported in [Mojolicious](https://bugzilla.mozilla.org/show_bug.cgi?id=1455495) yet, but [server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) can be used instead
@@ -34,24 +32,6 @@ Coming (hopefully) 2019. Triage needed.
 ## Advanced search page
 
 * UX analysis
-
-## Search results page
-
-* **[WIP]** [UX analysis](https://bugzilla.mozilla.org/show_bug.cgi?id=1525037)
-* Modernization
-    * Ajaxify results loader
-    * Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
-    * **[WIP]** [Re-implement bug list navigation with local storage](https://bugzilla.mozilla.org/show_bug.cgi?id=1496879)
-* Enhancements
-    * Provide a quick filter
-        * Open, Closed, All
-        * Time range (returning recent bugs by default, maybe 1 or 2 years?)
-        * [Bug type](https://bugzilla.mozilla.org/show_bug.cgi?id=1522341): defect, enhancement or task
-    * Reorganize alternate formats, saved search, etc. as a toolbar
-    * Make table header fixed
-    * Implement simple list for mobile as well as Detail View that can be switched from the traditional tabular List View (as seen in [BzDeck](https://github.com/bzdeck/bzdeck/wiki), [Buggy](https://www.peterbe.com/plog/buggy) and JIRA)
-    * [Highlight bugs with new changes/comments on search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450)
-    * [Implement bulk edit mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1531859), which will replace the separate **Change Several Bugs At Once** page
 
 ## Home page
 
