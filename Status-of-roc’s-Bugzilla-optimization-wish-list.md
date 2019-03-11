@@ -2,7 +2,9 @@ In 2013, Robert O’Callahan (roc) wrote a blog post titled [Optimizing Bugzilla
 
 ## Tracks which bugs have been modified since I last viewed them 
 
-You can already choose “Updated Since Last Visit” from the query list on [My Dashboard](https://bugzilla.mozilla.org/page.cgi?id=mydashboard.html), which is useful but unnoticeable. Using the [same API](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html), we also have added a [new changes indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) ([screenshot](https://twitter.com/BugzillaUX/status/1012407513826783233)) to bugs, just like Slack. Upcoming enhancements include: [logging the last visit timestamp on all visited bugs even if the user is not involved](https://bugzilla.mozilla.org/show_bug.cgi?id=1481106) and [highlighting bugs with new changes on bug lists](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450) as seen on GitHub issues.
+You can already choose “Updated Since Last Visit” from the query list on [My Dashboard](https://bugzilla.mozilla.org/page.cgi?id=mydashboard.html), which is useful but unnoticeable.
+
+Using the [same API](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html), we also have added a [new changes indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) ([screenshot](https://twitter.com/BugzillaUX/status/1012407513826783233)) to bugs, just like Slack. Upcoming enhancements include: [logging the last visit timestamp on all visited bugs even if the user is not involved](https://bugzilla.mozilla.org/show_bug.cgi?id=1481106) and [highlighting bugs with new changes on bug lists](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450) as seen on GitHub issues.
 
 We also need an [All Unreads view like Slack](https://slackhq.com/a-new-way-to-catch-up-in-slack).
 
@@ -34,7 +36,7 @@ We should be completely ditching mid-air collisions. See below for the plan.
 
 ## Try to avoid mid-air collisions by receiving notifications of updates by other users while I’m viewing the bug 
 
-Bugzilla once had a [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)-based push notification system called [Bugzfeed](https://wiki.mozilla.org/BMO/ChangeNotificationSystem), and [BzDeck was using it](https://github.com/bzdeck/bzdeck/issues/42) for real-time timeline updates. Bugzfeed was later decommissioned due to the lack of usage and architectural complexity.
+Bugzilla once had a [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)-based push notification system called [Bugzfeed](https://wiki.mozilla.org/BMO/ChangeNotificationSystem), and [BzDeck was using it](https://github.com/bzdeck/bzdeck/issues/42) for real-time timeline updates. Bugzfeed was later [decommissioned](https://bugzilla.mozilla.org/show_bug.cgi?id=1365450) due to the lack of usage and architectural complexity.
 
 The good news is, Bugzilla has then introduced an application framework called Mojolicious that comes with [real-time web features](https://mojolicious.org/perldoc/Mojolicious/Guides/Cookbook#REAL-TIME-WEB) including the native support for [EventSource](https://developer.mozilla.org/en-US/docs/Web/API/EventSource) and WebSockets. We hope Bugzfeed can be [reimplemented with Mojolicious](https://bugzilla.mozilla.org/show_bug.cgi?id=1281087) relatively easily, and real-time updates can be implemented on it.
 
