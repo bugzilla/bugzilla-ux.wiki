@@ -69,6 +69,7 @@ Coming (hopefully) 2019. Triage needed.
     * Implement password generator or requirements checker
     * Add support for Google and Firefox accounts?
     * Create an entire customer journey map
+    * Make Component Watching more noticeable so they won’t miss any change
 * Organize scattered documents/help on Wiki ([BMO](https://wiki.mozilla.org/BMO) & [upstream](https://wiki.mozilla.org/Bugzilla)), Read the Docs ([BMO](https://bmo.readthedocs.io/en/latest/) & [upstream](https://bugzilla.readthedocs.io/en/latest/)), in-product pages
 * Review page titles and social sharing metadata
 * Review [status, resolution (bug life cycle)](https://twitter.com/BugzillaUX/status/1045876852919742464) and other fields
