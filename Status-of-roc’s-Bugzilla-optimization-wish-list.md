@@ -24,7 +24,7 @@ Following the success of the [fixed, compact global header](https://bugzilla.moz
 
 ## Lets me make changes in situ 
 
-So far, we only have the Follow button that allows you to add themselves to the bug’s CC list. We need to solve the mid-air collision issue (see below) before [making bug pages Ajaxy](https://bugzilla.mozilla.org/show_bug.cgi?id=325501) by replacing a traditional form submission with [background API calls](https://bmo.readthedocs.io/en/latest/api/core/v1/bug.html#update-bug).
+So far, we only have the Follow button that allows to add youself to the bug’s CC list. We need to solve the mid-air collision issue (see below) before [making bug pages Ajaxy](https://bugzilla.mozilla.org/show_bug.cgi?id=325501) by replacing a traditional form submission with [background API calls](https://bmo.readthedocs.io/en/latest/api/core/v1/bug.html#update-bug).
 
 ## When committing changes, instantly move to the next bug 
 
