@@ -4,7 +4,7 @@ In 2013, Robert O’Callahan (roc) wrote a blog post titled [Optimizing Bugzilla
 
 You can already choose “Updated Since Last Visit” from the query list on [My Dashboard](https://bugzilla.mozilla.org/page.cgi?id=mydashboard.html), which is useful but unnoticeable.
 
-Using the [same API](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html), we also have added a [new changes indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) ([screenshot](https://twitter.com/BugzillaUX/status/1012407513826783233)) to bugs, just like Slack. Upcoming enhancements include: [logging the last visit timestamp on all visited bugs even if the user is not involved](https://bugzilla.mozilla.org/show_bug.cgi?id=1481106) and [highlighting bugs with new changes on bug lists](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450) as seen on GitHub issues.
+Using the [same API](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html), we also have added a [new changes indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) ([screenshot](https://twitter.com/BugzillaUX/status/1012407513826783233)) to bugs, just like Slack. Upcoming enhancements include: [logging the last visit timestamp on all visited bugs even if you’re not involved](https://bugzilla.mozilla.org/show_bug.cgi?id=1481106) and [highlighting bugs with new changes on bug lists](https://bugzilla.mozilla.org/show_bug.cgi?id=1472450) as seen on GitHub issues.
 
 We also need an [All Unreads view like Slack](https://slackhq.com/a-new-way-to-catch-up-in-slack).
 
