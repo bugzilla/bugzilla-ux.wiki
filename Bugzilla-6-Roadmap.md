@@ -5,7 +5,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 ## Site-wide redesign
 
 * [Create & implement new style guide](https://bugzilla.mozilla.org/show_bug.cgi?id=1377977)
-* Add dark theme
+* Add [Dark Mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1536679)
 
 ## Global navigation
 
