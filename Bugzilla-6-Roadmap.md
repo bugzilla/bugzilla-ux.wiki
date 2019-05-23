@@ -4,8 +4,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 
 ## Site-wide redesign
 
-* [Create & implement new style guide](https://bugzilla.mozilla.org/show_bug.cgi?id=1377977)
-* Add [Dark Mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1536679)
+* **[SHIPPED]** [Implement initial version of post-Sandstone theme including Dark Mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1377977)
 
 ## Global navigation
 
@@ -21,7 +20,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 
 * **[SHIPPED]** [Implement the "new changes since" indicator](https://bugzilla.mozilla.org/show_bug.cgi?id=1469023) using the [`bug_user_last_visit`](https://bmo.readthedocs.io/en/latest/api/core/v1/bug-user-last-visit.html) API method
 * **[SHIPPED]** [Give feedback when the Copy Summary button is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=1470275)
-* **[DONE]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
+* **[SHIPPED]** [Show image/text attachments inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1472522)
 * [Adjust modal bug page layout to introduce fixed header and 2-column layout](https://bugzilla.mozilla.org/show_bug.cgi?id=1330451)
 * [Automatically scroll down to new changes/comments](https://bugzilla.mozilla.org/show_bug.cgi?id=1534087)
 
