@@ -30,7 +30,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 * **[SHIPPED]** [Show often/recently used products/components on New Bug page](https://bugzilla.mozilla.org/show_bug.cgi?id=1473417)
 * **[SHIPPED]** [Insert form widgets for approval flag requests instead of free-form comment text](https://bugzilla.mozilla.org/show_bug.cgi?id=1489718)
 * **[SHIPPED]** [Add Ctrl/Cmd+Enter keyboard shortcut to submit form](https://bugzilla.mozilla.org/show_bug.cgi?id=1009716)
-* **[DONE]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
+* **[SHIPPED]** [Show number of review/feedback/needinfo in user autocomplete and prevent person from being added if requests are blocked](https://bugzilla.mozilla.org/show_bug.cgi?id=1477931)
 * **[WIP]** [Improve flag UI by using buttons instead of dropdown list](https://bugzilla.mozilla.org/show_bug.cgi?id=1489808)
 
 ## Comment editing
@@ -44,10 +44,15 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 
 * **[SHIPPED]** [Check attachment size client-side for too large files](https://bugzilla.mozilla.org/show_bug.cgi?id=1469333)
 * **[SHIPPED]** [Support drag & drop and and copy & paste on the attachment uploader](https://bugzilla.mozilla.org/show_bug.cgi?id=602313)
+
+## Advanced Search page
+
+* **[SHIPPED]** [Bug 1543700 - Reimplememt Custom Search UI on Advanced Search page](https://bugzilla.mozilla.org/show_bug.cgi?id=1543700)
+
 ## Search results page
 
 * **[DONE]** [UX analysis](https://bugzilla.mozilla.org/show_bug.cgi?id=1525037)
-* Modernization
+* **[WIP]** Modernization
     * Ajaxify results loader
     * Ajaxify column customizability (use [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) instead of cookies)
     * **[WIP]** [Re-implement bug list navigation with local storage](https://bugzilla.mozilla.org/show_bug.cgi?id=1496879)
