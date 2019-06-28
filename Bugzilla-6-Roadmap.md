@@ -47,7 +47,7 @@ Note: **SHIPPED** = available on bugzilla.mozilla.org, which will be the base of
 
 ## Advanced Search page
 
-* **[SHIPPED]** [Bug 1543700 - Reimplememt Custom Search UI on Advanced Search page](https://bugzilla.mozilla.org/show_bug.cgi?id=1543700)
+* **[SHIPPED]** [Reimplememt Custom Search UI on Advanced Search page](https://bugzilla.mozilla.org/show_bug.cgi?id=1543700)
 
 ## Search results page
 
